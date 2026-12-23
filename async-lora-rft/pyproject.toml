@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "async-lora-rft"
+version = "0.1.0"
+description = "Multi-Tenant Asynchronous Post-Training & Staleness-Controlled RL Engine (AReaL + PACE + REINFORCE-K + LoRAFusion + NB-LoRA)"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.optional-dependencies]
+a100 = [
+  "torch>=2.5.1",
+  "transformers>=4.46.0,<5.0.0",
+  "peft>=0.13.0,<1.0.0",
+  "accelerate>=0.34.0",
+  "filelock>=3.16.0",
+  "datasets>=3.0.0",
+]
+vllm = [
+  "vllm>=0.6.4",
+  "httpx>=0.27.0",
+]
+dev = [
+  "pytest>=8.0.0",
+]
+
+[project.scripts]
+async-lora-rft = "async_lora_rft.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["async_lora_rft*"]
