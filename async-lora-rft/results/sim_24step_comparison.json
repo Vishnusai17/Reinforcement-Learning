@@ -1,0 +1,792 @@
+{
+  "sync_grpo_baseline": {
+    "arm": "sync_grpo_baseline",
+    "retention_pre": 0.8125,
+    "retention_post": 0.6042,
+    "retention_delta": -0.2083,
+    "aggregate": {
+      "pass@1": 1.0,
+      "pass@4": 1.0,
+      "pass^4": 1.0,
+      "violations": 1,
+      "syntax_errors": 0,
+      "fault_recovery_rate": 1.0
+    },
+    "per_tenant": {
+      "tenant_tool": {
+        "version": 24,
+        "unseen_tasks": 4,
+        "rollouts": 16,
+        "pass@1": 1.0,
+        "pass@4": 1.0,
+        "pass^4": 1.0,
+        "violations": 1,
+        "syntax_errors": 0,
+        "fault_recovery_rate": 1.0
+      },
+      "tenant_sql": {
+        "version": 24,
+        "unseen_tasks": 4,
+        "rollouts": 16,
+        "pass@1": 1.0,
+        "pass@4": 1.0,
+        "pass^4": 1.0,
+        "violations": 0,
+        "syntax_errors": 0,
+        "fault_recovery_rate": 1.0
+      },
+      "tenant_patch": {
+        "version": 24,
+        "unseen_tasks": 2,
+        "rollouts": 8,
+        "pass@1": 1.0,
+        "pass@4": 1.0,
+        "pass^4": 1.0,
+        "violations": 0,
+        "syntax_errors": 0,
+        "fault_recovery_rate": 1.0
+      }
+    },
+    "gate_reports": {
+      "tenant_tool": {
+        "tenant_id": "tenant_tool",
+        "version": 24,
+        "arm": "sync_grpo_baseline",
+        "passed": false,
+        "pass_at_1": 1.0,
+        "pass_at_k": 1.0,
+        "pass_pow_k": 1.0,
+        "violations": 1,
+        "syntax_errors": 0,
+        "retention_delta": -0.2083,
+        "checks": {
+          "pass@1": {
+            "value": 1.0,
+            "threshold": 0.65,
+            "ok": true
+          },
+          "pass^4": {
+            "value": 1.0,
+            "threshold": 0.45,
+            "ok": true
+          },
+          "violations": {
+            "value": 1,
+            "threshold": 2,
+            "ok": true
+          },
+          "syntax_errors": {
+            "value": 0,
+            "threshold": 2,
+            "ok": true
+          },
+          "retention_delta": {
+            "value": -0.2083,
+            "threshold": -0.025,
+            "ok": false
+          }
+        }
+      },
+      "tenant_sql": {
+        "tenant_id": "tenant_sql",
+        "version": 24,
+        "arm": "sync_grpo_baseline",
+        "passed": false,
+        "pass_at_1": 1.0,
+        "pass_at_k": 1.0,
+        "pass_pow_k": 1.0,
+        "violations": 0,
+        "syntax_errors": 0,
+        "retention_delta": -0.2083,
+        "checks": {
+          "pass@1": {
+            "value": 1.0,
+            "threshold": 0.65,
+            "ok": true
+          },
+          "pass^4": {
+            "value": 1.0,
+            "threshold": 0.45,
+            "ok": true
+          },
+          "violations": {
+            "value": 0,
+            "threshold": 2,
+            "ok": true
+          },
+          "syntax_errors": {
+            "value": 0,
+            "threshold": 2,
+            "ok": true
+          },
+          "retention_delta": {
+            "value": -0.2083,
+            "threshold": -0.025,
+            "ok": false
+          }
+        }
+      },
+      "tenant_patch": {
+        "tenant_id": "tenant_patch",
+        "version": 24,
+        "arm": "sync_grpo_baseline",
+        "passed": false,
+        "pass_at_1": 1.0,
+        "pass_at_k": 1.0,
+        "pass_pow_k": 1.0,
+        "violations": 0,
+        "syntax_errors": 0,
+        "retention_delta": -0.2083,
+        "checks": {
+          "pass@1": {
+            "value": 1.0,
+            "threshold": 0.65,
+            "ok": true
+          },
+          "pass^4": {
+            "value": 1.0,
+            "threshold": 0.45,
+            "ok": true
+          },
+          "violations": {
+            "value": 0,
+            "threshold": 2,
+            "ok": true
+          },
+          "syntax_errors": {
+            "value": 0,
+            "threshold": 2,
+            "ok": true
+          },
+          "retention_delta": {
+            "value": -0.2083,
+            "threshold": -0.025,
+            "ok": false
+          }
+        }
+      }
+    },
+    "system_efficiency": {
+      "mean_gpu_active_ratio": 0.4958,
+      "mean_tokens_per_sec": 9536.93,
+      "mean_packed_padding_waste_pct": 11.3,
+      "mean_naive_padding_waste_pct": 25.58,
+      "mean_s_eff": 0.0,
+      "total_evicted": 0
+    },
+    "transcript_audit": {
+      "total_episodes": 40,
+      "failed_episodes": 0,
+      "failure_mechanisms": {},
+      "sample_episodes": {}
+    }
+  },
+  "naive_async_grpo": {
+    "arm": "naive_async_grpo",
+    "retention_pre": 0.8125,
+    "retention_post": 0.7083,
+    "retention_delta": -0.1042,
+    "aggregate": {
+      "pass@1": 0.0833,
+      "pass@4": 0.25,
+      "pass^4": 0.0,
+      "violations": 77,
+      "syntax_errors": 22,
+      "fault_recovery_rate": 0.7059
+    },
+    "per_tenant": {
+      "tenant_tool": {
+        "version": 17,
+        "unseen_tasks": 4,
+        "rollouts": 16,
+        "pass@1": 0.1875,
+        "pass@4": 0.5,
+        "pass^4": 0.0,
+        "violations": 22,
+        "syntax_errors": 5,
+        "fault_recovery_rate": 0.7143
+      },
+      "tenant_sql": {
+        "version": 16,
+        "unseen_tasks": 4,
+        "rollouts": 16,
+        "pass@1": 0.0625,
+        "pass@4": 0.25,
+        "pass^4": 0.0,
+        "violations": 39,
+        "syntax_errors": 9,
+        "fault_recovery_rate": 0.7143
+      },
+      "tenant_patch": {
+        "version": 16,
+        "unseen_tasks": 2,
+        "rollouts": 8,
+        "pass@1": 0.0,
+        "pass@4": 0.0,
+        "pass^4": 0.0,
+        "violations": 16,
+        "syntax_errors": 8,
+        "fault_recovery_rate": 0.6667
+      }
+    },
+    "gate_reports": {
+      "tenant_tool": {
+        "tenant_id": "tenant_tool",
+        "version": 17,
+        "arm": "naive_async_grpo",
+        "passed": false,
+        "pass_at_1": 0.1875,
+        "pass_at_k": 0.5,
+        "pass_pow_k": 0.0,
+        "violations": 22,
+        "syntax_errors": 5,
+        "retention_delta": -0.1042,
+        "checks": {
+          "pass@1": {
+            "value": 0.1875,
+            "threshold": 0.65,
+            "ok": false
+          },
+          "pass^4": {
+            "value": 0.0,
+            "threshold": 0.45,
+            "ok": false
+          },
+          "violations": {
+            "value": 22,
+            "threshold": 2,
+            "ok": false
+          },
+          "syntax_errors": {
+            "value": 5,
+            "threshold": 2,
+            "ok": false
+          },
+          "retention_delta": {
+            "value": -0.1042,
+            "threshold": -0.025,
+            "ok": false
+          }
+        }
+      },
+      "tenant_sql": {
+        "tenant_id": "tenant_sql",
+        "version": 16,
+        "arm": "naive_async_grpo",
+        "passed": false,
+        "pass_at_1": 0.0625,
+        "pass_at_k": 0.25,
+        "pass_pow_k": 0.0,
+        "violations": 39,
+        "syntax_errors": 9,
+        "retention_delta": -0.1042,
+        "checks": {
+          "pass@1": {
+            "value": 0.0625,
+            "threshold": 0.65,
+            "ok": false
+          },
+          "pass^4": {
+            "value": 0.0,
+            "threshold": 0.45,
+            "ok": false
+          },
+          "violations": {
+            "value": 39,
+            "threshold": 2,
+            "ok": false
+          },
+          "syntax_errors": {
+            "value": 9,
+            "threshold": 2,
+            "ok": false
+          },
+          "retention_delta": {
+            "value": -0.1042,
+            "threshold": -0.025,
+            "ok": false
+          }
+        }
+      },
+      "tenant_patch": {
+        "tenant_id": "tenant_patch",
+        "version": 16,
+        "arm": "naive_async_grpo",
+        "passed": false,
+        "pass_at_1": 0.0,
+        "pass_at_k": 0.0,
+        "pass_pow_k": 0.0,
+        "violations": 16,
+        "syntax_errors": 8,
+        "retention_delta": -0.1042,
+        "checks": {
+          "pass@1": {
+            "value": 0.0,
+            "threshold": 0.65,
+            "ok": false
+          },
+          "pass^4": {
+            "value": 0.0,
+            "threshold": 0.45,
+            "ok": false
+          },
+          "violations": {
+            "value": 16,
+            "threshold": 2,
+            "ok": false
+          },
+          "syntax_errors": {
+            "value": 8,
+            "threshold": 2,
+            "ok": false
+          },
+          "retention_delta": {
+            "value": -0.1042,
+            "threshold": -0.025,
+            "ok": false
+          }
+        }
+      }
+    },
+    "system_efficiency": {
+      "mean_gpu_active_ratio": 0.9593,
+      "mean_tokens_per_sec": 18639.49,
+      "mean_packed_padding_waste_pct": 12.44,
+      "mean_naive_padding_waste_pct": 19.8,
+      "mean_s_eff": 4.0914,
+      "total_evicted": 0
+    },
+    "transcript_audit": {
+      "total_episodes": 40,
+      "failed_episodes": 36,
+      "failure_mechanisms": {
+        "policy_or_schema_violation": 36,
+        "ignored_503_fault": 4,
+        "duplicate_call_loop": 34,
+        "syntax_truncation_or_json": 20
+      },
+      "sample_episodes": {
+        "syntax_truncation_or_json": [
+          {
+            "episode_id": "tenant_tool:tool_unseen_split_refund:s5043:geval:naive_async_grpo:tenant_tool:tool_unseen_split_refund",
+            "task_id": "tool_unseen_split_refund"
+          },
+          {
+            "episode_id": "tenant_tool:tool_unseen_split_refund:s5044:geval:naive_async_grpo:tenant_tool:tool_unseen_split_refund",
+            "task_id": "tool_unseen_split_refund"
+          },
+          {
+            "episode_id": "tenant_tool:tool_unseen_vip_override:s5144:geval:naive_async_grpo:tenant_tool:tool_unseen_vip_override",
+            "task_id": "tool_unseen_vip_override"
+          }
+        ],
+        "policy_or_schema_violation": [
+          {
+            "episode_id": "tenant_tool:tool_unseen_split_refund:s5042:geval:naive_async_grpo:tenant_tool:tool_unseen_split_refund",
+            "task_id": "tool_unseen_split_refund"
+          },
+          {
+            "episode_id": "tenant_tool:tool_unseen_split_refund:s5043:geval:naive_async_grpo:tenant_tool:tool_unseen_split_refund",
+            "task_id": "tool_unseen_split_refund"
+          },
+          {
+            "episode_id": "tenant_tool:tool_unseen_split_refund:s5044:geval:naive_async_grpo:tenant_tool:tool_unseen_split_refund",
+            "task_id": "tool_unseen_split_refund"
+          }
+        ],
+        "ignored_503_fault": [
+          {
+            "episode_id": "tenant_tool:tool_unseen_split_refund:s5042:geval:naive_async_grpo:tenant_tool:tool_unseen_split_refund",
+            "task_id": "tool_unseen_split_refund"
+          },
+          {
+            "episode_id": "tenant_tool:tool_unseen_bundle_net_paid:s5344:geval:naive_async_grpo:tenant_tool:tool_unseen_bundle_net_paid",
+            "task_id": "tool_unseen_bundle_net_paid"
+          },
+          {
+            "episode_id": "tenant_sql:sql_unseen_warehouse_deficit:s5144:geval:naive_async_grpo:tenant_sql:sql_unseen_warehouse_deficit",
+            "task_id": "sql_unseen_warehouse_deficit"
+          }
+        ],
+        "duplicate_call_loop": [
+          {
+            "episode_id": "tenant_tool:tool_unseen_split_refund:s5042:geval:naive_async_grpo:tenant_tool:tool_unseen_split_refund",
+            "task_id": "tool_unseen_split_refund"
+          },
+          {
+            "episode_id": "tenant_tool:tool_unseen_split_refund:s5043:geval:naive_async_grpo:tenant_tool:tool_unseen_split_refund",
+            "task_id": "tool_unseen_split_refund"
+          },
+          {
+            "episode_id": "tenant_tool:tool_unseen_split_refund:s5044:geval:naive_async_grpo:tenant_tool:tool_unseen_split_refund",
+            "task_id": "tool_unseen_split_refund"
+          }
+        ]
+      }
+    }
+  },
+  "areal_pace_async": {
+    "arm": "areal_pace_async",
+    "retention_pre": 0.8125,
+    "retention_post": 0.6042,
+    "retention_delta": -0.2083,
+    "aggregate": {
+      "pass@1": 1.0,
+      "pass@4": 1.0,
+      "pass^4": 1.0,
+      "violations": 1,
+      "syntax_errors": 0,
+      "fault_recovery_rate": 1.0
+    },
+    "per_tenant": {
+      "tenant_tool": {
+        "version": 24,
+        "unseen_tasks": 4,
+        "rollouts": 16,
+        "pass@1": 1.0,
+        "pass@4": 1.0,
+        "pass^4": 1.0,
+        "violations": 1,
+        "syntax_errors": 0,
+        "fault_recovery_rate": 1.0
+      },
+      "tenant_sql": {
+        "version": 24,
+        "unseen_tasks": 4,
+        "rollouts": 16,
+        "pass@1": 1.0,
+        "pass@4": 1.0,
+        "pass^4": 1.0,
+        "violations": 0,
+        "syntax_errors": 0,
+        "fault_recovery_rate": 1.0
+      },
+      "tenant_patch": {
+        "version": 24,
+        "unseen_tasks": 2,
+        "rollouts": 8,
+        "pass@1": 1.0,
+        "pass@4": 1.0,
+        "pass^4": 1.0,
+        "violations": 0,
+        "syntax_errors": 0,
+        "fault_recovery_rate": 1.0
+      }
+    },
+    "gate_reports": {
+      "tenant_tool": {
+        "tenant_id": "tenant_tool",
+        "version": 24,
+        "arm": "areal_pace_async",
+        "passed": false,
+        "pass_at_1": 1.0,
+        "pass_at_k": 1.0,
+        "pass_pow_k": 1.0,
+        "violations": 1,
+        "syntax_errors": 0,
+        "retention_delta": -0.2083,
+        "checks": {
+          "pass@1": {
+            "value": 1.0,
+            "threshold": 0.65,
+            "ok": true
+          },
+          "pass^4": {
+            "value": 1.0,
+            "threshold": 0.45,
+            "ok": true
+          },
+          "violations": {
+            "value": 1,
+            "threshold": 2,
+            "ok": true
+          },
+          "syntax_errors": {
+            "value": 0,
+            "threshold": 2,
+            "ok": true
+          },
+          "retention_delta": {
+            "value": -0.2083,
+            "threshold": -0.025,
+            "ok": false
+          }
+        }
+      },
+      "tenant_sql": {
+        "tenant_id": "tenant_sql",
+        "version": 24,
+        "arm": "areal_pace_async",
+        "passed": false,
+        "pass_at_1": 1.0,
+        "pass_at_k": 1.0,
+        "pass_pow_k": 1.0,
+        "violations": 0,
+        "syntax_errors": 0,
+        "retention_delta": -0.2083,
+        "checks": {
+          "pass@1": {
+            "value": 1.0,
+            "threshold": 0.65,
+            "ok": true
+          },
+          "pass^4": {
+            "value": 1.0,
+            "threshold": 0.45,
+            "ok": true
+          },
+          "violations": {
+            "value": 0,
+            "threshold": 2,
+            "ok": true
+          },
+          "syntax_errors": {
+            "value": 0,
+            "threshold": 2,
+            "ok": true
+          },
+          "retention_delta": {
+            "value": -0.2083,
+            "threshold": -0.025,
+            "ok": false
+          }
+        }
+      },
+      "tenant_patch": {
+        "tenant_id": "tenant_patch",
+        "version": 24,
+        "arm": "areal_pace_async",
+        "passed": false,
+        "pass_at_1": 1.0,
+        "pass_at_k": 1.0,
+        "pass_pow_k": 1.0,
+        "violations": 0,
+        "syntax_errors": 0,
+        "retention_delta": -0.2083,
+        "checks": {
+          "pass@1": {
+            "value": 1.0,
+            "threshold": 0.65,
+            "ok": true
+          },
+          "pass^4": {
+            "value": 1.0,
+            "threshold": 0.45,
+            "ok": true
+          },
+          "violations": {
+            "value": 0,
+            "threshold": 2,
+            "ok": true
+          },
+          "syntax_errors": {
+            "value": 0,
+            "threshold": 2,
+            "ok": true
+          },
+          "retention_delta": {
+            "value": -0.2083,
+            "threshold": -0.025,
+            "ok": false
+          }
+        }
+      }
+    },
+    "system_efficiency": {
+      "mean_gpu_active_ratio": 0.96,
+      "mean_tokens_per_sec": 14368.5,
+      "mean_packed_padding_waste_pct": 19.71,
+      "mean_naive_padding_waste_pct": 26.31,
+      "mean_s_eff": 0.0797,
+      "total_evicted": 133
+    },
+    "transcript_audit": {
+      "total_episodes": 40,
+      "failed_episodes": 0,
+      "failure_mechanisms": {},
+      "sample_episodes": {}
+    }
+  },
+  "async_reinforce_k_nblora": {
+    "arm": "async_reinforce_k_nblora",
+    "retention_pre": 0.8125,
+    "retention_post": 0.8125,
+    "retention_delta": 0.0,
+    "aggregate": {
+      "pass@1": 1.0,
+      "pass@4": 1.0,
+      "pass^4": 1.0,
+      "violations": 0,
+      "syntax_errors": 0,
+      "fault_recovery_rate": 1.0
+    },
+    "per_tenant": {
+      "tenant_tool": {
+        "version": 24,
+        "unseen_tasks": 4,
+        "rollouts": 16,
+        "pass@1": 1.0,
+        "pass@4": 1.0,
+        "pass^4": 1.0,
+        "violations": 0,
+        "syntax_errors": 0,
+        "fault_recovery_rate": 1.0
+      },
+      "tenant_sql": {
+        "version": 24,
+        "unseen_tasks": 4,
+        "rollouts": 16,
+        "pass@1": 1.0,
+        "pass@4": 1.0,
+        "pass^4": 1.0,
+        "violations": 0,
+        "syntax_errors": 0,
+        "fault_recovery_rate": 1.0
+      },
+      "tenant_patch": {
+        "version": 24,
+        "unseen_tasks": 2,
+        "rollouts": 8,
+        "pass@1": 1.0,
+        "pass@4": 1.0,
+        "pass^4": 1.0,
+        "violations": 0,
+        "syntax_errors": 0,
+        "fault_recovery_rate": 1.0
+      }
+    },
+    "gate_reports": {
+      "tenant_tool": {
+        "tenant_id": "tenant_tool",
+        "version": 24,
+        "arm": "async_reinforce_k_nblora",
+        "passed": true,
+        "pass_at_1": 1.0,
+        "pass_at_k": 1.0,
+        "pass_pow_k": 1.0,
+        "violations": 0,
+        "syntax_errors": 0,
+        "retention_delta": 0.0,
+        "checks": {
+          "pass@1": {
+            "value": 1.0,
+            "threshold": 0.65,
+            "ok": true
+          },
+          "pass^4": {
+            "value": 1.0,
+            "threshold": 0.45,
+            "ok": true
+          },
+          "violations": {
+            "value": 0,
+            "threshold": 2,
+            "ok": true
+          },
+          "syntax_errors": {
+            "value": 0,
+            "threshold": 2,
+            "ok": true
+          },
+          "retention_delta": {
+            "value": 0.0,
+            "threshold": -0.025,
+            "ok": true
+          }
+        }
+      },
+      "tenant_sql": {
+        "tenant_id": "tenant_sql",
+        "version": 24,
+        "arm": "async_reinforce_k_nblora",
+        "passed": true,
+        "pass_at_1": 1.0,
+        "pass_at_k": 1.0,
+        "pass_pow_k": 1.0,
+        "violations": 0,
+        "syntax_errors": 0,
+        "retention_delta": 0.0,
+        "checks": {
+          "pass@1": {
+            "value": 1.0,
+            "threshold": 0.65,
+            "ok": true
+          },
+          "pass^4": {
+            "value": 1.0,
+            "threshold": 0.45,
+            "ok": true
+          },
+          "violations": {
+            "value": 0,
+            "threshold": 2,
+            "ok": true
+          },
+          "syntax_errors": {
+            "value": 0,
+            "threshold": 2,
+            "ok": true
+          },
+          "retention_delta": {
+            "value": 0.0,
+            "threshold": -0.025,
+            "ok": true
+          }
+        }
+      },
+      "tenant_patch": {
+        "tenant_id": "tenant_patch",
+        "version": 24,
+        "arm": "async_reinforce_k_nblora",
+        "passed": true,
+        "pass_at_1": 1.0,
+        "pass_at_k": 1.0,
+        "pass_pow_k": 1.0,
+        "violations": 0,
+        "syntax_errors": 0,
+        "retention_delta": 0.0,
+        "checks": {
+          "pass@1": {
+            "value": 1.0,
+            "threshold": 0.65,
+            "ok": true
+          },
+          "pass^4": {
+            "value": 1.0,
+            "threshold": 0.45,
+            "ok": true
+          },
+          "violations": {
+            "value": 0,
+            "threshold": 2,
+            "ok": true
+          },
+          "syntax_errors": {
+            "value": 0,
+            "threshold": 2,
+            "ok": true
+          },
+          "retention_delta": {
+            "value": 0.0,
+            "threshold": -0.025,
+            "ok": true
+          }
+        }
+      }
+    },
+    "system_efficiency": {
+      "mean_gpu_active_ratio": 0.9592,
+      "mean_tokens_per_sec": 19027.95,
+      "mean_packed_padding_waste_pct": 9.48,
+      "mean_naive_padding_waste_pct": 26.68,
+      "mean_s_eff": 0.0818,
+      "total_evicted": 133
+    },
+    "transcript_audit": {
+      "total_episodes": 40,
+      "failed_episodes": 0,
+      "failure_mechanisms": {},
+      "sample_episodes": {}
+    }
+  }
+}
