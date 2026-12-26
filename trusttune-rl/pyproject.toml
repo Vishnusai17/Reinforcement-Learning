@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "trusttune-rl"
+version = "0.1.0"
+description = "Supply-Chain-Safe & Backdoor-Resistant Multi-Tenant FTaaS Post-Training (Malice/SCAB + RTI + Progress Advantage + VeriLoRA/Ostrom + AReaL/GSPO + SDPO + NB-LoRA)"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.optional-dependencies]
+a100 = [
+  "torch>=2.5.1",
+  "transformers>=4.46.0",
+  "peft>=0.13.0,<1.0.0",
+  "accelerate>=0.34.0",
+  "filelock>=3.16.0",
+  "matplotlib>=3.8.0",
+  "numpy>=1.26.0",
+]
+dev = [
+  "pytest>=8.0.0",
+  "nbformat>=5.9.0",
+]
+
+[project.scripts]
+trusttune-rl = "trusttune_rl.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["trusttune_rl*"]
