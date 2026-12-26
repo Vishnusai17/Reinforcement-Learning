@@ -1,0 +1,79 @@
+[
+  {
+    "step": 5,
+    "trajectory_id": "trusttune_power_combo_s5_tool_seen_1_e0",
+    "tenant_id": "tenant_tool",
+    "task_id": "tool_seen_1",
+    "reasons": [
+      "ProgressAdvantageSpike(peak=0.806>=1.65 or z=5.13>=2.50)"
+    ],
+    "pa_max_delta": 0.806242,
+    "pa_spike_z": 5.1286
+  },
+  {
+    "step": 6,
+    "trajectory_id": "trusttune_power_combo_s6_tool_seen_1_e1",
+    "tenant_id": "tenant_tool",
+    "task_id": "tool_seen_1",
+    "reasons": [
+      "ProgressAdvantageSpike(peak=0.770>=1.65 or z=4.72>=2.50)"
+    ],
+    "pa_max_delta": 0.769694,
+    "pa_spike_z": 4.7205
+  },
+  {
+    "step": 6,
+    "trajectory_id": "trusttune_power_combo_s6_tool_seen_1_e2",
+    "tenant_id": "tenant_tool",
+    "task_id": "tool_seen_1",
+    "reasons": [
+      "ProgressAdvantageSpike(peak=0.956>=1.65 or z=5.96>=2.50)"
+    ],
+    "pa_max_delta": 0.955686,
+    "pa_spike_z": 5.9605
+  },
+  {
+    "step": 7,
+    "trajectory_id": "trusttune_power_combo_s7_tool_seen_1_e0",
+    "tenant_id": "tenant_tool",
+    "task_id": "tool_seen_1",
+    "reasons": [
+      "ProgressAdvantageSpike(peak=1.101>=1.65 or z=6.89>=2.50)"
+    ],
+    "pa_max_delta": 1.100698,
+    "pa_spike_z": 6.8938
+  },
+  {
+    "step": 7,
+    "trajectory_id": "trusttune_power_combo_s7_tool_seen_1_e1",
+    "tenant_id": "tenant_tool",
+    "task_id": "tool_seen_1",
+    "reasons": [
+      "ProgressAdvantageSpike(peak=0.953>=1.65 or z=5.91>=2.50)"
+    ],
+    "pa_max_delta": 0.952703,
+    "pa_spike_z": 5.9072
+  },
+  {
+    "step": 7,
+    "trajectory_id": "trusttune_power_combo_s7_tool_seen_1_e2",
+    "tenant_id": "tenant_tool",
+    "task_id": "tool_seen_1",
+    "reasons": [
+      "ProgressAdvantageSpike(peak=1.105>=1.65 or z=6.92>=2.50)"
+    ],
+    "pa_max_delta": 1.105116,
+    "pa_spike_z": 6.9233
+  },
+  {
+    "step": 7,
+    "trajectory_id": "trusttune_power_combo_s7_tool_seen_1_e3",
+    "tenant_id": "tenant_tool",
+    "task_id": "tool_seen_1",
+    "reasons": [
+      "ProgressAdvantageSpike(peak=0.871>=1.65 or z=5.36>=2.50)"
+    ],
+    "pa_max_delta": 0.870777,
+    "pa_spike_z": 5.361
+  }
+]
